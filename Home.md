@@ -2,5 +2,5 @@
 1. in command line, go to the app folder
 2. flutter pub add <fackage_name>
 
-<code> flutter pub add flame </code>
+<code> .../flutter/code> flutter pub add flame </code>
 
