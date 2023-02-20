@@ -18,5 +18,3 @@ Instructions for installing Flutter packages
 > For example, to install the "flame" package, you would run:
 
 > `flutter pub add flame`
-
-I hope that helps! Let me know if you have any more questions.
